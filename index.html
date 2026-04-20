@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .gallary {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .gallary-item {
+        background-color: aliceblue;
+        border-radius: 0 4px 6px rgba(0, 0, 0, 0, 1);
+        overflow: hidden;
+        border-radius: 8px;
+      }
+      .gallary-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0, 1);
+      }
+      .gallary-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Nature Gallary</h1>
+    <div class="gallary">
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsooqhXj4AcMB4dUR_RXhdKDaQRIQwiWRNGA&s"
+          alt=""
+        />
+      </div>
+
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQym_gdutKEGYiG8UpFmCKzOa5z1gNOIVAeChqVIpCUYw&s"
+          alt=""
+        />
+      </div>
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRI14YsVGH4GWoqrWLBizfwmehKr4iiS_haYU33G_Gkg&s"
+          alt=""
+        />
+      </div>
+
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWJRkb1CFml8g-3-43FTZLfyeQZqYNpz7AJ6vd64Vqg&s"
+          alt=""
+        />
+      </div>
+
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwyDQG-ICv3pDcEASSCzK_OQfKj0eP3Vj__uCHmNesbg&s"
+          alt=""
+        />
+      </div>
+
+      <div class="gallary-item">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp6L0yKBRAXbGxytHjP-3wop3TkwwDNXVzxg&s"
+          alt=""
+        />
+      </div>
+
+      <div class="gallary-item">
+        <img
+          src="https://www.shutterstock.com/image-illustration/3d-wallpaper-design-beautiful-wall-260nw-1746574283.jpg"
+          alt=""
+        />
+      </div>
+    </div>
+  </body>
+</html>
